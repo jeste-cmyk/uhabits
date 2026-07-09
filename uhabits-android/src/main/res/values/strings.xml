@@ -124,6 +124,16 @@
     <string name="score_stack_widget" formatted="false">Score Stack Widget</string>
     <string name="history_stack_widget" formatted="false">History Stack Widget</string>
     <string name="streaks_stack_widget" formatted="false">Streaks Stack Widget</string>
+    <string name="widget_today">Today\'s Habits</string>
+    <string name="widget_today_description">Shows the habits still pending today.</string>
+    <string name="widget_today_title">Today</string>
+    <string name="widget_today_all_done">All done for today! 🎉</string>
+    <string name="widget_today_all_done_short">All done</string>
+    <string name="widget_today_more">+%1$d more</string>
+    <plurals name="widget_today_pending">
+        <item quantity="one">%1$d pending</item>
+        <item quantity="other">%1$d pending</item>
+    </plurals>
     <string name="best_streaks">Best streaks</string>
     <string name="every_day">Every day</string>
     <string name="every_week">Every week</string>

@@ -86,6 +86,9 @@ class WidgetUpdater(
             updateWidgets(modifiedHabitId, StreakWidgetProvider::class.java)
             updateWidgets(modifiedHabitId, FrequencyWidgetProvider::class.java)
             updateWidgets(modifiedHabitId, TargetWidgetProvider::class.java)
+            // The "today" widget reflects every pending habit, not a specific
+            // one, so it must be refreshed regardless of which habit changed.
+            updateWidgets(null, TodayHabitsWidgetProvider::class.java)
         }
     }
 
