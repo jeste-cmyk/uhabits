@@ -76,18 +76,22 @@
             android:id="@+id/todayWidgetRow0"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/widget_today_row_bg"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingTop="3dp"
-            android:paddingBottom="3dp">
+            android:paddingStart="10dp"
+            android:paddingTop="9dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="9dp">
 
             <ImageView
-                android:id="@+id/todayWidgetDot0"
-                android:layout_width="10dp"
-                android:layout_height="10dp"
-                android:layout_marginEnd="8dp"
+                android:id="@+id/todayWidgetBar0"
+                android:layout_width="4dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="10dp"
                 android:importantForAccessibility="no"
-                android:src="@drawable/widget_today_dot" />
+                android:src="@drawable/widget_today_bar" />
 
             <TextView
                 android:id="@+id/todayWidgetName0"
@@ -97,25 +101,37 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:textColor="@android:color/white"
-                android:textSize="13sp" />
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/todayWidgetRing0"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_marginStart="8dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/widget_today_ring" />
         </LinearLayout>
 
         <LinearLayout
             android:id="@+id/todayWidgetRow1"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/widget_today_row_bg"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingTop="3dp"
-            android:paddingBottom="3dp">
+            android:paddingStart="10dp"
+            android:paddingTop="9dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="9dp">
 
             <ImageView
-                android:id="@+id/todayWidgetDot1"
-                android:layout_width="10dp"
-                android:layout_height="10dp"
-                android:layout_marginEnd="8dp"
+                android:id="@+id/todayWidgetBar1"
+                android:layout_width="4dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="10dp"
                 android:importantForAccessibility="no"
-                android:src="@drawable/widget_today_dot" />
+                android:src="@drawable/widget_today_bar" />
 
             <TextView
                 android:id="@+id/todayWidgetName1"
@@ -125,25 +141,37 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:textColor="@android:color/white"
-                android:textSize="13sp" />
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/todayWidgetRing1"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_marginStart="8dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/widget_today_ring" />
         </LinearLayout>
 
         <LinearLayout
             android:id="@+id/todayWidgetRow2"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/widget_today_row_bg"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingTop="3dp"
-            android:paddingBottom="3dp">
+            android:paddingStart="10dp"
+            android:paddingTop="9dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="9dp">
 
             <ImageView
-                android:id="@+id/todayWidgetDot2"
-                android:layout_width="10dp"
-                android:layout_height="10dp"
-                android:layout_marginEnd="8dp"
+                android:id="@+id/todayWidgetBar2"
+                android:layout_width="4dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="10dp"
                 android:importantForAccessibility="no"
-                android:src="@drawable/widget_today_dot" />
+                android:src="@drawable/widget_today_bar" />
 
             <TextView
                 android:id="@+id/todayWidgetName2"
@@ -153,14 +181,23 @@
                 android:ellipsize="end"
                 android:maxLines="1"
                 android:textColor="@android:color/white"
-                android:textSize="13sp" />
+                android:textSize="15sp" />
+
+            <ImageView
+                android:id="@+id/todayWidgetRing2"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_marginStart="8dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/widget_today_ring" />
         </LinearLayout>
 
         <TextView
             android:id="@+id/todayWidgetMore"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingTop="4dp"
+            android:paddingStart="4dp"
+            android:paddingTop="2dp"
             android:textColor="#B3FFFFFF"
             android:textSize="12sp"
             android:visibility="gone" />

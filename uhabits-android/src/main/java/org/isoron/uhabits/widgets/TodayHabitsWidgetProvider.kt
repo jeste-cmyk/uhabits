@@ -110,13 +110,11 @@ class TodayHabitsWidgetProvider : AppWidgetProvider() {
             val row = ROW_IDS[i]
             if (i < shown) {
                 val habit = pending[i]
+                val color = theme.color(habit.color).toInt()
                 views.setViewVisibility(row.rowId, View.VISIBLE)
                 views.setTextViewText(row.nameId, habit.name)
-                views.setInt(
-                    row.dotId,
-                    "setColorFilter",
-                    theme.color(habit.color).toInt()
-                )
+                views.setInt(row.barId, "setColorFilter", color)
+                views.setInt(row.ringId, "setColorFilter", color)
             } else {
                 views.setViewVisibility(row.rowId, View.GONE)
             }
@@ -148,15 +146,20 @@ class TodayHabitsWidgetProvider : AppWidgetProvider() {
         )
     }
 
-    private data class RowIds(val rowId: Int, val dotId: Int, val nameId: Int)
+    private data class RowIds(
+        val rowId: Int,
+        val barId: Int,
+        val nameId: Int,
+        val ringId: Int
+    )
 
     companion object {
         private const val MAX_ROWS = 3
 
         private val ROW_IDS = listOf(
-            RowIds(R.id.todayWidgetRow0, R.id.todayWidgetDot0, R.id.todayWidgetName0),
-            RowIds(R.id.todayWidgetRow1, R.id.todayWidgetDot1, R.id.todayWidgetName1),
-            RowIds(R.id.todayWidgetRow2, R.id.todayWidgetDot2, R.id.todayWidgetName2)
+            RowIds(R.id.todayWidgetRow0, R.id.todayWidgetBar0, R.id.todayWidgetName0, R.id.todayWidgetRing0),
+            RowIds(R.id.todayWidgetRow1, R.id.todayWidgetBar1, R.id.todayWidgetName1, R.id.todayWidgetRing1),
+            RowIds(R.id.todayWidgetRow2, R.id.todayWidgetBar2, R.id.todayWidgetName2, R.id.todayWidgetRing2)
         )
     }
 }
